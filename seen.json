@@ -2586,6 +2586,30 @@
 "url": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115644"
 }
 },
+"1f4915ce5506f1c6": {
+"first_seen": 1798062603,
+"post": {
+"company": "BDO Canada",
+"first_seen": 1798062603,
+"locations": [
+"Toronto, ON, Canada",
+"Calgary, AB, Canada",
+"Oakville, ON, Canada",
+"Ottawa, ON, Canada",
+"Vancouver, BC, Canada",
+"Halifax Regional Municipality, NS, Canada"
+],
+"posted_at": 1797984000,
+"posted_label": null,
+"source": "Simplify",
+"terms": [
+"Summer 2027"
+],
+"tier": 2,
+"title": "Technical Consulting Co-op Intern - Multiple Teams",
+"url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558"
+}
+},
 "201919ebabe4c47f": {
 "first_seen": 1789527488,
 "post": {
